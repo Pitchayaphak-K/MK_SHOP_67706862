@@ -11,6 +11,13 @@
           โต๊ะ {{ table }}
         </option>
       </select>
+      
+    </div>
+    <div class="mb-4 text-center"> 
+    <button type="button" class="btn btn-outline-success">เนื้อสัตว์</button>
+    <button type="button" class="btn btn-outline-success">ผัก</button>
+    <button type="button" class="btn btn-outline-success">เครื่องดื่ม</button>
+    <button type="button" class="btn btn-outline-success">ทั้งหมด</button>
     </div>
 
     <!-- แสดงสินค้า -->
